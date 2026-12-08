@@ -17,7 +17,7 @@ spec:
         - name: ghcr-secret
       containers:
         - name: obsidian-wiki
-          image: ghcr.io/kkw855/obsidian-wiki:087ec12a952910ac22c52d3cf93ad9b94703bed5
+          image: ghcr.io/kkw855/obsidian-wiki:9a5d3d58e8cd5ac14fe5f456aa52c8b0b23b1237
           ports:
             - containerPort: 80
 ---
